@@ -1,0 +1,556 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0c1a12; /* Темно-зелений фон з макету */
+    color: #ffffff;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #4ade80; /* Зелений акцент */
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    background-color: #4ade80;
+    color: #0c1a12;
+    padding: 12px 30px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+.btn:hover {
+    background-color: #22c55e;
+}
+
+/* ХЕДЕР */
+.header {
+    background-color: #050d08;
+    padding: 15px 0;
+}
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav__list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.nav__link {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+/* ГЕРОЙ-БАНЕР */
+.hero {
+    background: url('assets/image 1 (1).png') no-repeat center center/cover;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.hero__title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    line-height: 1.3;
+    text-shadow: 3 3 3 3 rgba(0,0,0,0.1);
+}
+
+/* ПЕРЕВАГИ (Grid з автопідлаштуванням) */
+.features { padding: 60px 0; }
+.features__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.feature-card {
+    background-color: #092615;
+    border: 1px solid #14532d;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* КВІЗ */
+.quiz-banner {
+    background-color: #000000;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 60px;
+}
+.quiz__container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* КАТАЛОГ */
+.catalog__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px; /* Відступи між картками */
+    padding: 40px 15px;
+}
+
+/* СТИЛІ КАРТКИ ТОВАРУ */
+.product-card {
+    background-color: #051a0e; /* Дуже темний зелений фон картки */
+    border: 2px solid #14532d;   /* Ледь помітна зелена рамка (опціонально для чіткості) */
+    border-radius: 20px;         /* Велике скруглення кутів самої картки */
+    padding: 35px 25px;          /* Внутрішні відступи */
+    
+    display: flex;
+    flex-direction: column;      /* Елементи шикуються вертикально один під одним */
+    align-items: center;         /* Центрування всіх елементів по горизонталі */
+    text-align: center;
+    
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Ефект при наведенні на картку */
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(74, 222, 128, 0.1);
+}
+
+/* Контейнер для картинки */
+.product-card__image-box {
+    width: 100%;
+    max-width: 240px;
+    height: 200px;               /* Фіксована висота для вирівнювання картинок */
+    background-color: #ffffff;   /* Білий фон для картинки, як на скріншоті */
+    border-radius: 4px;          /* Невеличке скруглення для білого фону */
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;         /* Відступ від картинки до тексту */
+}
+
+.product-card__image-box img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;         /* Картинка не спотворюється і вписується в білий блок */
+}
+
+/* Назва товару */
+.product-card__title {
+    color: #ffffff;
+    font-size: 1.35rem;
+    font-family: Arial, sans-serif;
+    font-weight: normal;
+    line-height: 1.4;
+    margin-bottom: 35px;         /* Відступ від тексту до кнопки */
+}
+
+.product-card__title span {
+    font-weight: bold;           /* Назва моделі виділена жирнішим */
+}
+
+/* НЕОНОВА КНОПКА */
+.product-card__btn {
+    display: inline-block;
+    width: 130px;                /* Фіксована ширина кнопки-овалу */
+    height: 50px;                /* Висота кнопки */
+    background-color: #5ef1a1;   /* Той самий яскраво-зелений колір з макету */
+    border-radius: 18px;         /* Сильне скруглення кутів кнопки */
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Ефект при наведенні на кнопку */
+.product-card__btn:hover {
+    background-color: #4ade80;   /* Трохи темніший зелений при наведенні */
+    transform: scale(1.05);      /* Легке збільшення */
+}
+/* Базовий контейнер для всієї секції тест-драйву */
+.test-drive {
+    background-color: #0c1a12; /* Темний фон секції */
+    padding: 60px 0;           /* Вертикальні відступи, щоб блок не прилипав до інших */
+}
+
+/* Флекс-контейнер, що об'єднує текст та картинку */
+.test-drive__container {
+    display: flex;
+    align-items: center;       /* Центрує текст по вертикалі відносно картинки */
+    justify-content: space-between; /* Розштовхує текст ліворуч, а фото — праворуч */
+    gap: 40px;                 /* Створює фіксований безпечний простір між текстом і фото */
+}
+
+/* Ліва колонка з текстом */
+.test-drive__content {
+    flex: 1;                   /* Дозволяє колонці займати доступний простір */
+    max-width: 500px;          /* Обмежує максимальну ширину тексту, щоб він не розтягувався в один довгий рядок */
+}
+
+/* Заголовок "Спробуй безкоштовно..." */
+.test-drive__content h2 {
+    font-size: 2.2rem;         /* Робимо заголовок великим та помітним */
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 20px;       /* Відступ знизу до опису */
+    line-height: 1.3;
+}
+
+/* Опис "Залиш заявку..." */
+.test-drive__content p {
+    font-size: 1.1rem;
+    color: #cbd5e1;            /* Трохи м'якший білий/сірий колір для тексту */
+    margin-bottom: 35px;       /* Гарний помітний відступ від тексту до кнопки */
+    line-height: 1.6;          /* Збільшуємо міжрядковий інтервал, щоб текст "дихав" */
+}
+
+/* Права колонка з картинкою */
+.test-drive__img {
+    flex: 1;                   /* Займає рівну з текстом частину ширини */
+    display: flex;
+    justify-content: flex-end; /* Притискає саму картинку до правого краю */
+}
+
+.test-drive__img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;       /* Скруглення кутів картинки, як на макеті */
+    object-fit: cover;
+}
+
+/* =======================================================
+   Адаптивність: перехід у мобільний режим (менше 768px)
+   ======================================================= */
+@media (max-width: 768px) {
+    .test-drive__container {
+        flex-direction: column; /* Текст і картинка стають один під одним */
+        text-align: center;     /* Центруємо текст на мобільних */
+        gap: 30px;
+    }
+    
+    .test-drive__content {
+        max-width: 100%;        /* На мобільних текст може займати всю ширину екрана */
+    }
+    
+    .test-drive__img {
+        justify-content: center; /* Центруємо картинку на мобільних */
+    }
+}
+
+/* ФУТЕР */
+.footer {
+    background-color: #050d08;
+    padding: 40px 0 20px;
+}
+.footer__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.footer__menu {
+    display: flex;
+    gap: 40px;
+}
+.footer__menu ul { list-style: none; }
+.footer__menu a { color: #fff; text-decoration: none; line-height: 2; }
+.footer__socials { display: flex; gap: 15px; }
+.footer__bottom {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+/* =======================================================
+   МЕДІА-ЗАПИТИ ДЛЯ АДАПТИВНОСТІ (Планшети та Мобільні)
+   ======================================================= */
+
+@media (max-width: 768px) {
+    /* Зменшуємо шрифти */
+    .hero__title { font-size: 1.8rem; }
+    
+    /* Переводимо флекс-контейнери у вертикальний режим */
+    .quiz__container, 
+    .test-drive__container,
+    .footer__container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav__list {
+        display: none; /* Тут зазвичай реалізують бургер-меню */
+    }
+
+    .hero {
+        height: 350px;
+        text-align: center;
+    }
+}
+/* =======================================================
+   ФІКС СТОРІНКИ ТЕСТ-ДРАЙВУ
+   ======================================================= */
+
+/* Змушуємо головний контейнер ділити сторінку навпіл */
+.booking-hero__container {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 50px !important;
+    padding: 60px 15px !important;
+}
+
+/* Ліва частина з текстом */
+.booking-hero__info {
+    flex: 1 !important;
+    text-align: left !important;
+}
+
+.booking-hero__title {
+    font-size: 2.8rem !important;
+    color: #4ade80 !important;
+    margin-bottom: 20px !important;
+}
+
+.booking-hero__text {
+    font-size: 1.1rem !important;
+    color: #cbd5e1 !important;
+    margin-bottom: 20px !important;
+}
+
+.booking-hero__list {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.booking-hero__list li {
+    margin-bottom: 10px !important;
+    font-size: 1.1rem !important;
+}
+
+/* Права частина — блок форми (робимо видиму картку) */
+.booking-card {
+    flex: 1 !important;
+    max-width: 450px !important;
+    width: 100% !important;
+    background-color: #051a0e !important;
+    border: 2px solid #14532d !important;
+    padding: 30px !important;
+    border-radius: 20px !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
+}
+
+/* Наведення ладу всередині форми */
+.booking-form {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 15px !important;
+}
+
+.form-group {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 5px !important;
+    text-align: left !important;
+}
+
+.form-group label {
+    color: #4ade80 !important;
+    font-size: 0.9rem !important;
+}
+
+/* Розтягуємо інпути на всю ширину картки */
+.form-group input, 
+.form-group select {
+    width: 100% !important;
+    display: block !important;
+    background-color: #0c1a12 !important;
+    border: 1px solid #14532d !important;
+    padding: 12px !important;
+    color: #fff !important;
+    border-radius: 8px !important;
+    box-sizing: border-box !important;
+}
+
+/* Кнопка */
+.booking-form__btn {
+    width: 100% !important;
+    padding: 12px !important;
+    margin-top: 10px !important;
+    cursor: pointer !important;
+}
+
+/* НИЖНЯ СЕКЦІЯ (ШОУРУМ) */
+.showroom-location {
+    padding: 60px 0 !important;
+}
+
+.location__grid {
+    display: flex !important;
+    gap: 40px !important;
+    margin-top: 30px !important;
+}
+
+.location__info, .location__map {
+    flex: 1 !important;
+    background-color: #051a0e !important;
+    border: 1px solid #14532d !important;
+    padding: 30px !important;
+    border-radius: 20px !important;
+    text-align: left !important;
+}
+
+.location__map {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 200px !important;
+}
+
+/* Мобільна версія */
+@media (max-width: 850px) {
+    .booking-hero__container, .location__grid {
+        flex-direction: column !important;
+    }
+    .booking-card {
+        max-width: 100% !important;
+    }
+}
+.blog-section {
+            background-color: #0c1a12;
+            padding: 60px 0 !important;
+        }
+
+        .blog-title {
+            font-size: 2.5rem;
+            color: #4ade80;
+            text-align: center;
+            margin-bottom: 40px !important;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Контейнер для списку статей */
+        .blog__container {
+            max-width: 800px !important;
+            margin: 0 auto !important;
+            padding: 0 15px !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 50px !important; /* Створює великий відступ між статтями */
+        }
+
+        /* Окрема картка статті */
+        .blog-card {
+            background-color: #051a0e !important;
+            border: 1px solid #14532d !important;
+            border-radius: 16px !important;
+            overflow: hidden !important;
+            display: flex !important;
+            flex-direction: column !important;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3) !important;
+        }
+
+        /* Обгортка для зображення */
+        .blog-card__image-box {
+            width: 100% !important;
+            max-height: 400px !important;
+            overflow: hidden !important;
+            background-color: #000;
+        }
+
+        .blog-card__image-box img {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: cover !important; /* Картинка красиво заповнює блок, не деформуючись */
+            display: block !important;
+        }
+
+        /* Текстовий контент статті з внутрішніми відступами */
+        .blog-card__content {
+            padding: 30px !important; /* Робить відступи від країв картки */
+            text-align: left !important;
+        }
+
+        .blog-card__title {
+            font-size: 1.8rem !important;
+            color: #ffffff !important;
+            margin-bottom: 12px !important;
+            line-height: 1.3 !important;
+        }
+
+        .blog-card__text {
+            font-size: 1.1rem !important;
+            color: #cbd5e1 !important;
+            line-height: 1.6 !important;
+            margin-bottom: 20px !important;
+        }
+
+        /* Посилання "Читати далі" */
+        .blog-card__link {
+            display: inline-block !important;
+            color: #4ade80 !important;
+            text-decoration: none !important;
+            font-weight: bold !important;
+            font-size: 1.05rem !important;
+            transition: color 0.3s ease !important;
+        }
+
+        .blog-card__link:hover {
+            color: #22c55e !important;
+            text-decoration: underline !important;
+        }
+
+
+/* ОНОВЛЕНА КНОПКА «ДЕТАЛЬНІШЕ» */
+.product-card__btn {
+    display: flex;               /* Перетворюємо на флекс-контейнер */
+    align-items: center;         /* Центруємо текст по вертикалі */
+    justify-content: center;     /* Центруємо текст по горизонталі */
+    
+    width: 140px;                /* Трохи збільшуємо ширину для балансу */
+    height: 45px;                /* Оптимальна висота кнопки */
+    
+    background-color: #5ef1a1;   /* Яскравий зелений колір з макету */
+    color: #051a0e;              /* Темний колір тексту (колір картки) для чіткого контрасту */
+    
+    font-size: 0.95rem;          /* Акуратний розмір шрифту */
+    font-weight: bold;           /* Робимо текст жирнішим */
+    text-decoration: none;       /* Прибираємо стандартне підкреслення посилання */
+    
+    border-radius: 25px;         /* Повністю круглі боки (ефект капсули) */
+    box-shadow: 0 4px 15px rgba(94, 241, 161, 0.2); /* Легка підсвітка знизу */
+    
+    transition: all 0.3s ease;   /* Плавна анімація для всіх змін */
+}
+
+/* Ефект при наведенні на кнопку */
+.product-card__btn:hover {
+    background-color: #ffffff;   /* Зміна фону на білий при наведенні */
+    color: #051a0e;              /* Залишаємо темний текст */
+    transform: translateY(-2px); /* Кнопка ніби підводиться вгору */
+    box-shadow: 0 6px 20px rgba(94, 241, 161, 0.4); /* Посилюємо ефект світіння */
+}
+
+/* Ефект при натисканні */
+.product-card__btn:active {
+    transform: translateY(0);    /* Повертається на місце при кліку */
+}

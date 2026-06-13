@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Твій міський транспорт 2026</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<style>
+    
+
+        .contacts-section {
+            background-color: #0c1a12;
+            padding: 80px 0 !important;
+        }
+
+        .contacts-title {
+            font-size: 2.8rem;
+            color: #4ade80;
+            text-align: center;
+            margin-bottom: 50px !important;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Головний контейнер на дві колонки */
+        .contacts__container {
+            max-width: 1100px !important;
+            margin: 0 auto !important;
+            padding: 0 15px !important;
+            display: flex !important;
+            flex-direction: row !important;
+            justify-content: space-between !important;
+            align-items: stretch !important; /* Щоб обидві колонки були однієї висоти */
+            gap: 50px !important;
+        }
+
+        /* ЛІВА КОЛОНКА — Блок з інформацією */
+        .contacts__info {
+            flex: 1 !important;
+            background-color: #051a0e !important;
+            border: 2px solid #14532d !important;
+            padding: 40px !important;
+            border-radius: 20px !important;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4) !important;
+            text-align: left !important;
+        }
+
+        .contacts__item {
+            margin-bottom: 30px !important;
+        }
+
+        .contacts__item:last-child {
+            margin-bottom: 0 !important;
+        }
+
+        .contacts__item h3 {
+            color: #4ade80 !important;
+            font-size: 1.3rem !important;
+            margin-bottom: 10px !important;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .contacts__item p, .contacts__item a {
+            color: #ffffff !important;
+            font-size: 1.15rem !important;
+            line-height: 1.6 !important;
+            text-decoration: none !important;
+        }
+
+        .contacts__item a:hover {
+            color: #4ade80 !important;
+        }
+
+        /* Блок соцмереж всередині контактів */
+        .contacts__socials {
+            display: flex !important;
+            gap: 15px !important;
+            margin-top: 15px !important;
+        }
+
+        .contacts__socials a img {
+            width: 40px !important;
+            height: 40px !important;
+            transition: transform 0.3s ease !important;
+        }
+
+        .contacts__socials a img:hover {
+            transform: scale(1.1) !important;
+        }
+
+        /* ПРАВА КОЛОНКА — Карта */
+        .contacts__map-box {
+            flex: 1.2 !important; /* Карта буде трішки ширшою за текст */
+            border-radius: 20px !important;
+            overflow: hidden !important;
+            border: 2px solid #14532d !important;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4) !important;
+            min-height: 400px !important;
+        }
+
+        /* Стиль для iframe Гугл-карти, щоб вона розтягувалася ідеально */
+        .contacts__map-box iframe {
+            width: 100% !important;
+            height: 100% !important;
+            border: none !important;
+            display: block !important;
+        }
+
+        /* АДАПТИВНІСТЬ ДЛЯ МОБІЛЬНИХ СМАРТФОНІВ */
+        @media (max-width: 850px) {
+            .contacts__container {
+                flex-direction: column !important; /* Перебудовує в одну колонку на смартфонах */
+                gap: 30px !important;
+            }
+            .contacts__map-box {
+                min-height: 300px !important;
+            }
+            .contacts-title {
+                font-size: 2.2rem;
+                margin-bottom: 30px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo"><img src="assets/images 2.png" alt="Логотип"></a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">головна</a></li>
+                    <li><a href="catalog.html" class="nav__link active">Продукція</a></li>
+                    <li><a href="about.html" class="nav__link">Про нас</a></li>
+                    <li><a href="test-drive.html" class="nav__link">Тест-драйв</a></li>
+                    <li><a href="blog.html" class="nav__link">Блог</a></li>
+                    <li><a href="contact.html" class="nav__link">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contacts-section">
+            <h1 class="contacts-title">Наші контакти</h1>
+            
+            <div class="contacts__container">
+                
+                <div class="contacts__info">
+                    <div class="contacts__item">
+                        <h3>📍 Наша адреса</h3>
+                        <p>м. Київ, вул. Електротранспортна, 26 <br>(Шоурум біля метро)</p>
+                    </div>
+
+                    <div class="contacts__item">
+                        <h3>📞 Телефони для зв'язку</h3>
+                        <p><a href="tel:+380991234567">+38 (099) 123-45-67</a></p>
+                        <p><a href="tel:+380671234567">+38 (067) 123-45-67</a></p>
+                    </div>
+
+                    <div class="contacts__item">
+                        <h3>✉️ Електронна пошта</h3>
+                        <p><a href="mailto:info@scooter-drive.ua">info@scooter-drive.ua</a></p>
+                    </div>
+
+                    <div class="contacts__item">
+                        <h3>📱 Ми в соцмережах</h3>
+                        <div class="contacts__socials">
+                            <a href="#"><img src="assets/free-icon-instagram-3955024 1.png" alt="Instagram"></a>
+                            <a href="#"><img src="assets/free-icon-youtube-4494485 1.png" alt="YouTube"></a>
+                            <a href="#"><img src="assets/free-icon-telegram-2111646 1.png" alt="Telegram"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contacts__map-box">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d40632.417252119934!2d30.51351185!3d50.44372985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce42d99723fb%3A0x868bfa17db238ff7!2z0JrQuNGD0LIsIDAyMDAw!5e0!3m2!1suk!2sua!4v1710000000000!5m2!1suk!2sua" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__menu">
+                <ul>
+                    <li><a href="about.html">Про нас</a></li>
+                    <li><a href="test-drive.html">Тест-драйв</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                </ul>
+                <ul>
+                    <li><a href="index.html">головна</a></li>
+                    <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer__logo">
+                <img src="assets/images 2.png" alt="Логотип">
+            </div>
+            <div class="footer__socials">
+                <a href="https://www.instagram.com/kugoo.com.ua/"><img src="assets/free-icon-instagram-3955024 1.png" alt="Instagram"></a>
+                <a href="https://www.youtube.com/playlist?list=PLJG5VqgL3EbcAo0TDJA9gFcdK1cMlIM3i"><img src="assets/free-icon-youtube-4494485 1.png" alt="YouTube"></a>
+                <a href="https://t.me/s/electrosamokat_ua?q=%23electricscooter"><img src="assets/free-icon-telegram-2111646 1.png" alt="Telegram"></a>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>© Всі права захищені. Сайт створений в школі "Logika"</p>
+        </div>
+    </footer>
+
+</body>
+</html>

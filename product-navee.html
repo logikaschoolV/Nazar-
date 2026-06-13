@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Електросамокат Navee XT5 Max — Купити в 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ВНУТРІШНІ СТИЛІ ДЛЯ СТОРІНКИ ТОВАРУ */
+        .pd-page {
+            background-color: #0c1a12 !important;
+            padding: 50px 0 !important;
+            font-family: Arial, sans-serif !important;
+            color: #ffffff !important;
+        }
+
+        .pd-container {
+            max-width: 1200px !important;
+            margin: 0 auto !important;
+            padding: 0 20px !important;
+            box-sizing: border-box !important;
+        }
+
+        .pd-breadcrumbs {
+            font-size: 0.95rem !important;
+            color: #6b7280 !important;
+            margin-bottom: 35px !important;
+            text-align: left !important;
+        }
+        .pd-breadcrumbs a { color: #4ade80 !important; text-decoration: none !important; }
+        .pd-breadcrumbs span { color: #fff !important; }
+
+        /* Двоколонкова структура */
+        .pd-wrapper {
+            display: flex !important;
+            flex-direction: row !important;
+            gap: 50px !important;
+            align-items: flex-start !important;
+            margin-bottom: 60px !important;
+        }
+
+        /* БОКС ДЛЯ КАРТИНКИ (Він повернеться і буде білим) */
+        .pd-media {
+            flex: 1 !important;
+            max-width: 450px !important;
+            width: 100% !important;
+        }
+
+        .pd-image-box {
+            background-color: #ffffff !important;
+            border-radius: 20px !important;
+            padding: 30px !important;
+            height: 400px !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            box-sizing: border-box !important;
+        }
+
+        .pd-image-box img {
+            max-width: 100% !important;
+            max-height: 100% !important;
+            object-fit: contain !important;
+            display: block !important;
+        }
+
+        /* Права колонка з текстом */
+        .pd-content {
+            flex: 1 !important;
+            text-align: left !important;
+        }
+
+        .pd-title {
+            font-size: 2.8rem !important;
+            color: #ffffff !important;
+            line-height: 1.2 !important;
+            margin: 0 0 15px 0 !important;
+            font-weight: bold !important;
+        }
+        .pd-title span { color: #4ade80 !important; }
+
+        .pd-status {
+            color: #22c55e !important;
+            font-weight: bold !important;
+            font-size: 1.1rem !important;
+            margin-bottom: 20px !important;
+        }
+
+        /* Блок цін */
+        .pd-price-zone {
+            display: flex !important;
+            align-items: center !important;
+            gap: 20px !important;
+            margin-bottom: 25px !important;
+        }
+        .pd-price-new { font-size: 2.6rem !important; color: #4ade80 !important; font-weight: bold !important; }
+        .pd-price-old { font-size: 1.6rem !important; color: #6b7280 !important; text-decoration: line-through !important; }
+
+        .pd-desc {
+            color: #cbd5e1 !important;
+            font-size: 1.1rem !important;
+            line-height: 1.6 !important;
+            margin-bottom: 35px !important;
+            max-width: 650px !important;
+        }
+
+        /* Кнопки Купити та Тест-драйв */
+        .pd-buttons {
+            display: flex !important;
+            gap: 20px !important;
+            margin-bottom: 40px !important;
+        }
+
+        .pd-btn {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            height: 54px !important;
+            padding: 0 35px !important;
+            font-size: 1.1rem !important;
+            font-weight: bold !important;
+            text-decoration: none !important;
+            border-radius: 27px !important;
+            transition: all 0.3s ease !important;
+            box-sizing: border-box !important;
+        }
+
+        .pd-btn--action {
+            background-color: #4ade80 !important;
+            color: #0c1a12 !important;
+        }
+        .pd-btn--action:hover { 
+            background-color: #22c55e !important; 
+            transform: translateY(-2px) !important; 
+        }
+
+        .pd-btn--outline {
+            background-color: transparent !important;
+            color: #4ade80 !important;
+            border: 2px solid #4ade80 !important;
+        }
+        .pd-btn--outline:hover { 
+            background-color: #4ade80 !important; 
+            color: #0c1a12 !important; 
+            transform: translateY(-2px) !important; 
+        }
+
+        /* Списочок переваг */
+        .pd-features-list {
+            border-top: 1px solid #14532d !important;
+            padding-top: 25px !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 12px !important;
+        }
+        .pd-feat-item { color: #cbd5e1 !important; font-size: 1.05rem !important; text-align: left !important;}
+        .pd-feat-item span { color: #4ade80 !important; font-weight: bold !important; }
+
+        /* ТАБЛИЦЯ ХАРАКТЕРИСТИК */
+        .pd-specs-section { margin-top: 60px !important; text-align: left !important; }
+        .pd-specs-title { font-size: 2rem !important; color: #4ade80 !important; margin-bottom: 25px !important; }
+
+        .pd-table-wrapper {
+            background-color: #051a0e !important;
+            border: 2px solid #14532d !important;
+            border-radius: 15px !important;
+            overflow: hidden !important;
+        }
+
+        .pd-table {
+            width: 100% !important;
+            border-collapse: collapse !important;
+        }
+        .pd-table tr { border-bottom: 1px solid #14532d !important; }
+        .pd-table tr:last-child { border-bottom: none !important; }
+        .pd-table tr:nth-child(even) { background-color: #072213 !important; }
+
+        .pd-table td {
+            padding: 18px 25px !important;
+            color: #ffffff !important;
+            font-size: 1.1rem !important;
+        }
+        .pd-table td:first-child {
+            color: #cbd5e1 !important;
+            font-weight: bold !important;
+            width: 40% !important;
+        }
+
+        /* Адаптивність під мобільні */
+        @media (max-width: 850px) {
+            .pd-wrapper { flex-direction: column !important; gap: 30px !important; }
+            .pd-media { max-width: 100% !important; }
+            .pd-image-box { height: 300px !important; }
+            .pd-title { font-size: 2rem !important; }
+            .pd-buttons { flex-direction: column !important; gap: 15px !important; }
+            .pd-btn { width: 100% !important; }
+            .pd-table td { padding: 12px 15px !important; font-size: 1rem !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo"><img src="assets/images 2.png" alt="Логотип"></a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">головна</a></li>
+                    <li><a href="catalog.html" class="nav__link">Продукція</a></li>
+                    <li><a href="about.html" class="nav__link">Про нас</a></li>
+                    <li><a href="test-drive.html" class="nav__link">Тест-драйв</a></li>
+                    <li><a href="blog.html" class="nav__link">Блог</a></li>
+                    <li><a href="contact.html" class="nav__link">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+   <main class="pd-page">
+    <div class="pd-container">
+        
+        <div class="pd-breadcrumbs">
+            <a href="index.html">Головна</a> / <a href="catalog.html">Каталог</a> / <span>Navee XT5 Max</span>
+        </div>
+
+        <div class="pd-wrapper">
+            
+            <div class="pd-media">
+                <div class="pd-image-box">
+                    <img src="assets/image 2.png" alt="Електросамокат Navee XT5 Max">
+                </div>
+            </div>
+
+            <div class="pd-content">
+                <h1 class="pd-title">Електросамокат <br><span>Navee XT5 Max</span></h1>
+                <div class="pd-status">● В наявності</div>
+                
+                <div class="pd-price-zone">
+                    <span class="pd-price-new">24 999 ₴</span>
+                    <span class="pd-price-old">27 500 ₴</span>
+                </div>
+
+                <p class="pd-desc">
+                    Нове покоління міського транспорту 2026 року. Navee XT5 Max оснащений потужним мотор-колесом, яке дозволяє легко долати підйоми, та інтелектуальною системою збереження енергії для максимального запасу ходу.
+                </p>
+
+                <div class="pd-buttons">
+                    <a href="contact.html" class="pd-btn pd-btn--action">Купити зараз</a>
+                    <a href="test-drive.html" class="pd-btn pd-btn--outline">Записатись на Тест-Драйв</a>
+                </div>
+
+                <div class="pd-features-list">
+                    <div class="pd-feat-item">🛡️ <span>2 роки</span> офіційної гарантії</div>
+                    <div class="pd-feat-item">🚚 <span>Безкоштовна</span> доставка в день замовлення</div>
+                </div>
+            </div>
+
+        </div>
+
+        <section class="pd-specs-section">
+            <h2 class="pd-specs-title">Технічні характеристики</h2>
+            <div class="pd-table-wrapper">
+                <table class="pd-table">
+                    <tr><td>Максимальна швидкість</td><td>до 32 км/год</td></tr>
+                    <tr><td>Запас ходу на одному заряді</td><td>до 70 км</td></tr>
+                    <tr><td>Потужність двигуна</td><td>500 Вт (пікова 900 Вт)</td></tr>
+                    <tr><td>Ємність акумулятора</td><td>12.5 Аг (48В)</td></tr>
+                    <tr><td>Діаметр коліс</td><td>10 дюймів (пневматичні)</td></tr>
+                    <tr><td>Максимальне навантаження</td><td>до 120 кг</td></tr>
+                    <tr><td>Час повної зарядки</td><td>близько 6 годин</td></tr>
+                    <tr><td>Вага самоката</td><td>22 кг</td></tr>
+                </table>
+            </div>
+        </section>
+
+    </div>
+</main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__menu">
+                <ul>
+                    <li><a href="about.html">Про нас</a></li>
+                    <li><a href="test-drive.html">Тест-драйв</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                </ul>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer__logo">
+                <img src="assets/images 2.png" alt="Логотип">
+            </div>
+           <div class="footer__socials">
+                <a href="https://www.instagram.com/kugoo.com.ua/"><img src="assets/free-icon-instagram-3955024 1.png" alt="Instagram"></a>
+                <a href="https://www.youtube.com/playlist?list=PLJG5VqgL3EbcAo0TDJA9gFcdK1cMlIM3i"><img src="assets/free-icon-youtube-4494485 1.png" alt="YouTube"></a>
+                <a href="https://t.me/s/electrosamokat_ua?q=%23electricscooter"><img src="assets/free-icon-telegram-2111646 1.png" alt="Telegram"></a>
+            </div>
+        <div class="footer__bottom">
+            <p>© Всі права захищені. Сайт створений в школі "Logika"</p>
+        </div>
+    </footer>
+
+</body>
+</html>
